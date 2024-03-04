@@ -27,3 +27,5 @@ Er zijn dus veel verschillende toegankelijkheidsprincipes in code waar rekening 
 
 ## We love web blog, spint 7
 ### Met Simon Riisnæs Dagfinrud — NOKO
+
+
