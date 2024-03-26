@@ -1,7 +1,7 @@
 # Progressive enhancement 
 
 ### Introductie 
-Ik heb twee artikelen over het thema _Progressive enhancement_ gelezen en met daarop gebaseerd kennis een verslag geschreven over dit thema. 
+Ik heb twee artikelen over de _Progressive enhancement_ gelezen en met daarop gebaseerd kennis een verslag geschreven over dit thema. 
 
 
 
