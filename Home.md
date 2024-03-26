@@ -25,7 +25,6 @@ Er zijn dus veel verschillende toegankelijkheidsprincipes in code waar rekening 
 
 ![image](https://github.com/aliceafanasieva/we-love-web-blog/assets/66431299/ef921ebd-7c21-4784-911c-4535c012d3ec)
 
-## We love web blog, spint 7
-### Met Simon Riisnæs Dagfinrud — NOKO
+
 
 
