@@ -34,6 +34,3 @@ Deze twee artikelen hebben een gemeenschappelijk gedachte over de belang van de 
 **"The power of progressive enhancement"** - [archive.hankchizljaw.com](https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/)  
 
 **"Understanding Progressive Enhancement"** - [alistapart.com](https://alistapart.com/article/understandingprogressiveenhancement/)
-
-
-- Ten koste van het originele gedachte om web universeel toegankelijk te maken voor iedereen. 
