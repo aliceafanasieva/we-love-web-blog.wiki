@@ -1,4 +1,23 @@
-## We love web blog, spint 6
+# We love web 
+
+## Sprint 12
+### Met Jad Joubran
+**Jad Joubran** - de oprichter van Interactive learning platform voor programmeren - heeft een presentatie gegeven over twee onderwerpen: hoe je eigen business moet starten en hoe je meer effectief kan leren.     
+**Eigen business starten**  
+Jad heeft eerst verteld hoe hij op het idee kwam om eigen business te gaan starten en hoe het slimst zal zijn als iemand dit idee krijgt. In zijn verhaal legde hij bijzondere nadruk op het feit dat het gebruik van zijn feedback de beste manier is om verder te komen. Dat het niet nodig is om vanaf het allereerste begin een startup in zijn meest complete vorm te lanceren. Het is beter om klein te beginnen, te beginnen met basisfunctionaliteit en een eenvoudig concept, en gebruikers het product te laten testen. En breng op basis van de beoordelingen steeds opnieuw wijzigingen aan en verbeter zo uw product (website), waardoor de functionaliteit geleidelijk wordt gecompliceerd.   
+Jan heeft ook bepaalde punten aangegeven, die je moet vermijden:  
+* Betaal niet voor ads: klanten skippen ads, ads zijn storend bij gebruikservaring en geven negatieve associatie met jouw project. 
+* Ga geen gebruik maken van marketing "trucjes" zoals black friday kortingen, clickbates etc.
+* Geef de klant geen valse verwachtingen. 
+
+Jan raadt wel aan om de verwachtingen te overtreffen door een kwaliteitsproduct te produceren tegen hogere kosten dan de prijs. Hij adviseert je te focussen op een positieve indruk van het product, want het meest waardevolle is wanneer jouw klant, door een positieve beoordeling, jouw product aanbeveelt aan andere klanten (zijn vrienden). Ook adviseert hij om de hoogste prioriteit te geven aan de kwaliteit van het product, omdat dit de basis is van correct en gewetensvol ondernemen. Ook adviseert hij om je niveau niet te overschatten, dit zul je in de toekomst niet meer kunnen volhouden. Dit kan leiden tot het verlies van klanten die zullen zien dat wat er in de eerste plaats was en de reden waarom ze bij u terechtkwamen, niet langer relevant is. Ook adviseert hij niet om winst na te jagen. Het belangrijkste is dat je geniet van het proces zelf, van het creëren van een kwaliteitsproduct waar klanten blij mee zullen zijn. Hij adviseert ook om het vertrouwen bij uw klanten op lange termijn te bevorderen en te behouden. Dit kan helpen als u besluit een nieuw project te lanceren: uw klanten zullen hierop overstappen omdat ze u vertrouwen.
+
+Jan heeft geadviseerd dit schema aan te houden: 
+
+**Verzamel feedback -> idee -> prototype -> publish -> verzamelen feedback ... etc. **
+
+
+## Spint 6
 
 ### Met Fenna de Wilde
 **Fenna de Wilde** - Creative front-end developer. Momenteel werkend bij _Bakken&Baeck_, een Noorse tech-driven design studio. Voorheen Build in Amsterdam, een digital agency gefocust rondom branding, strategie en e-commerce. Fenna is een oud CMD-student en al 4.5 jaar actief is als creative front-end developer, heeft haar ervaring met ons gedeeld over de Accessibility Design & Development. Tijdens de we-love-web liet ze meerdere sites zien waar zij aan had gewerkt. Er was zelfs een site bij die genomineerd was als website van het jaar. Fenna had recentelijk ook aan een crypto website gewerkt waarbij ze de branding van crypto zelf wilde veranderen. De website heet Phantom en zij wilden de site vriendelijker eruit laten zien. Zwart kan namelijk mensen afschrikken die niks begrijpen van cryptocurrency.
