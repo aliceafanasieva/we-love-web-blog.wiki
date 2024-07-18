@@ -2,19 +2,24 @@
 
 ## Sprint 12
 ### Met Jad Joubran
-**Jad Joubran** - de oprichter van Interactive learning platform voor programmeren - heeft een presentatie gegeven over twee onderwerpen: hoe je eigen business moet starten en hoe je meer effectief kan leren.     
+**Jad Joubran** - de oprichter van Interactive learning platform voor programmeren - heeft een presentatie gegeven over twee onderwerpen: hoe je eigen business moet starten en hoe je meer effectief kan leren.       
 **Eigen business starten**  
 Jad heeft eerst verteld hoe hij op het idee kwam om eigen business te gaan starten en hoe het slimst zal zijn als iemand dit idee krijgt. In zijn verhaal legde hij bijzondere nadruk op het feit dat het gebruik van zijn feedback de beste manier is om verder te komen. Dat het niet nodig is om vanaf het allereerste begin een startup in zijn meest complete vorm te lanceren. Het is beter om klein te beginnen, te beginnen met basisfunctionaliteit en een eenvoudig concept, en gebruikers het product te laten testen. En breng op basis van de beoordelingen steeds opnieuw wijzigingen aan en verbeter zo uw product (website), waardoor de functionaliteit geleidelijk wordt gecompliceerd.   
 Jan heeft ook bepaalde punten aangegeven, die je moet vermijden:  
 * Betaal niet voor ads: klanten skippen ads, ads zijn storend bij gebruikservaring en geven negatieve associatie met jouw project. 
-* Ga geen gebruik maken van marketing "trucjes" zoals black friday kortingen, clickbates etc.
+* Ga geen gebruik maken van marketing trucs zoals black friday kortingen, clickbaits etc.
 * Geef de klant geen valse verwachtingen. 
 
-Jan raadt wel aan om de verwachtingen te overtreffen door een kwaliteitsproduct te produceren tegen hogere kosten dan de prijs. Hij adviseert je te focussen op een positieve indruk van het product, want het meest waardevolle is wanneer jouw klant, door een positieve beoordeling, jouw product aanbeveelt aan andere klanten (zijn vrienden). Ook adviseert hij om de hoogste prioriteit te geven aan de kwaliteit van het product, omdat dit de basis is van correct en gewetensvol ondernemen. Ook adviseert hij om je niveau niet te overschatten, dit zul je in de toekomst niet meer kunnen volhouden. Dit kan leiden tot het verlies van klanten die zullen zien dat wat er in de eerste plaats was en de reden waarom ze bij u terechtkwamen, niet langer relevant is. Ook adviseert hij niet om winst na te jagen. Het belangrijkste is dat je geniet van het proces zelf, van het creëren van een kwaliteitsproduct waar klanten blij mee zullen zijn. Hij adviseert ook om het vertrouwen bij uw klanten op lange termijn te bevorderen en te behouden. Dit kan helpen als u besluit een nieuw project te lanceren: uw klanten zullen hierop overstappen omdat ze u vertrouwen.
+Jan raadt wel aan om de verwachtingen te overtreffen door een kwaliteitsproduct te produceren tegen hogere kosten dan de prijs. Hij adviseert zich te focussen op een positieve indruk van het product, want het meest waardevolle is wanneer jouw klant, door een positieve beoordeling, jouw product aanbeveelt aan andere klanten (zijn vrienden). Ook adviseert hij om de hoogste prioriteit te geven aan de kwaliteit van het product, omdat dit de basis is van correct en gewetensvol ondernemen. Ook adviseert hij om je niveau niet te overschatten, dit zul je in de toekomst niet meer kunnen volhouden. Dit kan leiden tot het verlies van klanten die zullen zien dat wat er in de eerste plaats was en de reden waarom ze bij u terechtkwamen, niet langer relevant is. Ook adviseert hij niet om winst na te jagen. Het belangrijkste is dat je geniet van het proces zelf, van het creëren van een kwaliteitsproduct waar klanten blij mee zullen zijn. Hij adviseert ook om het vertrouwen bij uw klanten op lange termijn te bevorderen en te behouden. Dit kan helpen als u besluit een nieuw project te lanceren: uw klanten zullen hierop overstappen omdat ze u vertrouwen.
 
 Jan heeft geadviseerd dit schema aan te houden: 
 
-**Verzamel feedback -> idee -> prototype -> publish -> verzamelen feedback ... etc. **
+**Verzamel feedback -> idee -> prototype -> publish -> verzamelen feedback ... etc. **  
+
+
+### Pre-CSS day
+
+
 
 
 ## Spint 6
