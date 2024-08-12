@@ -3,7 +3,7 @@
 ## Riisnæs Dagfinrud
 
 
-## Met Jad Joubran
+## Jad Joubran
 **Jad Joubran** - de oprichter van Interactive learning platform voor programmeren - heeft een presentatie gegeven over twee onderwerpen: hoe je eigen business moet starten en hoe je meer effectief kan leren.       
 **Eigen business starten**  
 Jad heeft eerst verteld hoe hij op het idee kwam om eigen business te gaan starten en hoe het slimst zal zijn als iemand dit idee krijgt. In zijn verhaal legde hij bijzondere nadruk op het feit dat het gebruik van zijn feedback de beste manier is om verder te komen. Dat het niet nodig is om vanaf het allereerste begin een startup in zijn meest complete vorm te lanceren. Het is beter om klein te beginnen, te beginnen met basisfunctionaliteit en een eenvoudig concept, en gebruikers het product te laten testen. En breng op basis van de beoordelingen steeds opnieuw wijzigingen aan en verbeter zo uw product (website), waardoor de functionaliteit geleidelijk wordt gecompliceerd.   
@@ -19,7 +19,7 @@ Jan heeft geadviseerd dit schema aan te houden:
 **Verzamel feedback -> idee -> prototype -> publish -> verzamelen feedback ... etc. **  
 
 
-## Met Fenna de Wilde
+## Fenna de Wilde
 **Fenna de Wilde** - Creative front-end developer. Momenteel werkend bij _Bakken&Baeck_, een Noorse tech-driven design studio. Voorheen Build in Amsterdam, een digital agency gefocust rondom branding, strategie en e-commerce. Fenna is een oud CMD-student en al 4.5 jaar actief is als creative front-end developer, heeft haar ervaring met ons gedeeld over de Accessibility Design & Development. Tijdens de we-love-web liet ze meerdere sites zien waar zij aan had gewerkt. Er was zelfs een site bij die genomineerd was als website van het jaar. Fenna had recentelijk ook aan een crypto website gewerkt waarbij ze de branding van crypto zelf wilde veranderen. De website heet Phantom en zij wilden de site vriendelijker eruit laten zien. Zwart kan namelijk mensen afschrikken die niks begrijpen van cryptocurrency.
 
 Bij het bouwen van websites benadrukte ze het belang van _toegankelijkheid_ voor alle gebruikers.   
