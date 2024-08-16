@@ -28,5 +28,7 @@ https://github.com/user-attachments/assets/3b4cc917-97da-42bb-8edd-927abc41aaeb
 <img width="774" alt="image" src="https://github.com/user-attachments/assets/f3d0ea28-82aa-4bfc-8390-6d7de48b95d4">   
 
 ### Cursor
-<img width="848" alt="image" src="https://github.com/user-attachments/assets/f4a14697-4808-4b33-ac51-9e75b30c6b41">
+<img width="816" alt="image" src="https://github.com/user-attachments/assets/c8498393-99b3-402f-8c86-9bf247634cbb">  
+<img width="533" alt="image" src="https://github.com/user-attachments/assets/55432a53-acfb-407a-b11e-f6336b5ede27">
+
 
