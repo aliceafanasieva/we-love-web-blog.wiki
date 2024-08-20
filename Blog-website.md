@@ -10,18 +10,26 @@ Bij mijn ontwerp heb ik inspiratie gehaald van 00s tumblr blogs en websites, met
 
 Hieronder is te zien hoe ontwerp op verschillende devices (mobile, tablet en desktop) zal uitzien. 
 
-_Mobile_
-
+<details>
+<summary>
+<i>Mobile</i>
+</summary> 
 https://github.com/user-attachments/assets/a766c35b-2666-4b37-b04e-01bb2c4ff70d  
+</details>
 
-_Tablet_
-
+<details>
+<summary>
+<i>Tablet</i>
+</summary> 
 https://github.com/user-attachments/assets/96f15f91-d8f4-4812-a66c-dbb07264f699
+</details>
 
-_Desktop_
-
+<details>
+<summary>
+<i>Desktop</i>
+</summary> 
 https://github.com/user-attachments/assets/3b4cc917-97da-42bb-8edd-927abc41aaeb
-
+</details>
 
 ## Interacties
 ### Slow reveal
