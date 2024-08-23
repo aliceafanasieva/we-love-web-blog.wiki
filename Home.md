@@ -56,6 +56,30 @@ Er zijn dus veel verschillende toegankelijkheidsprincipes in code waar rekening 
 
 ![image](https://github.com/aliceafanasieva/we-love-web-blog/assets/66431299/ef921ebd-7c21-4784-911c-4535c012d3ec)
 
+## Tim Borst
+
+### Wie is Tim Borst?
+
+Na zijn afstuderen in 2006/2007 in Communicatie en Multimedia Design (CMD) besloot Tim zijn eigen eenmanszaak te starten in frontend development. Samen met een paar vrienden vond hij een betaalbare studio waar ze een goed samenwerkingsverband vormden. Tim vertelde in zijn verhaal dat hij aan het begin van zijn startup bijna elke opdracht die hem werd aangeboden ging nemen. Deze bereidheid om steeds 'ja' te zeggen, zorgde ervoor dat hij een uitgebreid klantenbestand opbouwde en veel kansen kreeg om zijn vaardigheden te ontwikkelen. Samen met zijn vrienden erkende hij elkaars sterke punten en hielpen ze elkaar met verschillende projecten. Dit leidde uiteindelijk tot de oprichting van een agency, een gezamenlijk bedrijf dat uitgroeide tot een middelgroot bureau dat diensten leverde aan gerenommeerde bedrijven zoals Audi en andere grote namen.
+
+Hoewel Tim veel leerde en zijn bedrijf een succesvolle groei doormaakte, merkte hij na verloop van tijd dat hij steeds minder bezig was met de werkzaamheden die hem echt voldoening gaven. Deze realisatie bracht hem in 2019 tot een moeilijk besluit: hij verliet het bedrijf dat hij samen met zijn vrienden had opgericht en begon opnieuw, dit keer weer als zelfstandige.
+
+De reis die hij heeft afgelegd was er een van vele uitdagingen en waardevolle lessen. Een van de belangrijkste inzichten die hij onderweg opdeed, was het belang van het altijd opstellen en versturen van een offerte naar klanten. Daarnaast leerde hij dat het cruciaal is om de financiën goed bij te houden, iets wat hij soms uit het oog verloor vanwege zijn grote passie voor het creatieve werk. Ondanks de obstakels kijkt Tim met voldoening terug op zijn reis en is hij dankbaar voor de kansen die hij heeft gekregen om zijn talenten te ontwikkelen en prachtig werk te creëren.
+
+### Wat heeft hij besproken tijdens zijn presentatie?
+
+Tijdens zijn presentatie deelde Tim uitgebreid zijn levensverhaal, waarbij hij sprak over hoe hij zijn passie tijdens zijn studie wist om te zetten in een bloeiende carrière. Hij gaf waardevolle adviezen voor iedereen die overweegt om voor zichzelf te beginnen, en benadrukte het belang van ambitie, doorzettingsvermogen en het aangaan van uitdagingen in je werk. Tim illustreerde zijn verhaal met talloze voorbeelden van zijn eigen werk en vertelde vol trots over de samenwerkingen die hij heeft gehad met grote bedrijven.
+
+Zijn presentatie was niet alleen een terugblik op zijn eigen carrière, maar ook een bron van inspiratie voor anderen. Tim benadrukte dat het essentieel is om voortdurend te blijven leren en jezelf te blijven ontwikkelen, zowel op professioneel vlak als in samenwerking met anderen. Hij deelde niet alleen successen, maar ook de lessen die hij heeft geleerd van de uitdagingen die hij onderweg tegenkwam.
+
+### Wat heb je geleerd van zijn presentatie?
+
+De presentatie van Tim Borst was voor mij een bron van enorme inspiratie en motivatie. Hij liet een indrukwekkende collectie van zijn werk zien, wat me diep raakte en me aanmoedigde om mijn eigen ambities na te streven. Tim sprak over het belang van voortdurende groei en ontwikkeling, niet alleen door je eigen vaardigheden te verbeteren, maar ook door effectief samen te werken met collega’s en vrienden.
+
+Een van de meest waardevolle lessen die ik uit zijn presentatie haalde, was het belang van een brede visie hebben, met name op gebieden waar je misschien minder ervaring in hebt, zoals financiën. Het inzicht dat hij deelde over het belang van financiële controle en het sturen van offertes heeft me doen realiseren hoe belangrijk het is om naast je creatieve passie ook aandacht te besteden aan de zakelijke aspecten van je werk.
+
+Door Tim’s verhaal kreeg ik een veel duidelijker beeld van wat mijn toekomst na het afronden van mijn studie zou kunnen inhouden. Het hielp me niet alleen om de waarde van de expertise die ik al heb te waarderen, maar gaf me ook een duidelijker inzicht in hoe ik mijn eigen pad kan vormgeven en mijn carrière op een succesvolle manier kan ontwikkelen.
+
 ## Pre-CSS Day
 
 
