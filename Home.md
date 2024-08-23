@@ -58,17 +58,9 @@ Er zijn dus veel verschillende toegankelijkheidsprincipes in code waar rekening 
 
 ## Tim Borst
 
-### Wie is Tim Borst?
-
 Na zijn afstuderen in 2006/2007 in Communicatie en Multimedia Design (CMD) besloot Tim zijn eigen eenmanszaak te starten in frontend development. Samen met een paar vrienden vond hij een betaalbare studio waar ze een goed samenwerkingsverband vormden. Tim vertelde in zijn verhaal dat hij aan het begin van zijn startup bijna elke opdracht die hem werd aangeboden ging nemen. Deze bereidheid om steeds 'ja' te zeggen, zorgde ervoor dat hij een uitgebreid klantenbase opbouwde en veel kansen kreeg om zijn vaardigheden te ontwikkelen. Samen met zijn vrienden erkende hij elkaars sterke punten en hielpen ze elkaar met verschillende projecten. Dit leidde uiteindelijk tot de oprichting van een agency, een gezamenlijk bedrijf dat uitgroeide tot een middelgroot bureau dat diensten leverde aan grote bedrijven zoals Audi.
 Hoewel Tim veel leerde en zijn bedrijf een succesvolle groei doormaakte, merkte hij na verloop van tijd dat hij steeds minder bezig was met de werkzaamheden die hem echt voldoening gaven. Deze realisatie bracht hem in 2019 tot een besluit om het bedrijf te verlaten en verder zelfstandig te gaan.
 Hij heeft veel uitdagingen en waardevolle lessen gehad. Een van de belangrijkste dingen die hij begreep, was het belang van het altijd opstellen en versturen van een offerte naar klanten. Daarnaast leerde hij dat het cruciaal is om de financiën goed bij te houden, iets wat hij soms uit het oog verloor vanwege zijn grote passie voor het creatieve werk. Ondanks de obstakels kijkt Tim met voldoening terug op zijn reis en is hij dankbaar voor de kansen die hij heeft gekregen om zijn talenten te ontwikkelen en door te groeien in creativiteit.
-
-### Wat was besproken tijdens de presentatie?
-
-Tijdens zijn presentatie deelde Tim uitgebreid zijn levensverhaal, waarbij hij sprak over hoe hij zijn passie tijdens zijn studie wist om te zetten in een bloeiende carrière. Hij gaf waardevolle adviezen voor iedereen die overweegt om voor zichzelf te beginnen, en benadrukte het belang van ambitie, doorzettingsvermogen en het aangaan van uitdagingen in je werk. Tim illustreerde zijn verhaal met talloze voorbeelden van zijn eigen werk en vertelde vol trots over de samenwerkingen die hij heeft gehad met grote bedrijven.
-
-Zijn presentatie was niet alleen een terugblik op zijn eigen carrière, maar ook een bron van inspiratie voor anderen. Tim benadrukte dat het essentieel is om voortdurend te blijven leren en jezelf te blijven ontwikkelen, zowel op professioneel vlak als in samenwerking met anderen. Hij deelde niet alleen successen, maar ook de lessen die hij heeft geleerd van de uitdagingen die hij onderweg tegenkwam.
 
 ### Wat heb ik geleerd van de presentatie?
 
