@@ -66,13 +66,13 @@ Hoewel Tim veel leerde en zijn bedrijf een succesvolle groei doormaakte, merkte 
 
 De reis die hij heeft afgelegd was er een van vele uitdagingen en waardevolle lessen. Een van de belangrijkste inzichten die hij onderweg opdeed, was het belang van het altijd opstellen en versturen van een offerte naar klanten. Daarnaast leerde hij dat het cruciaal is om de financiën goed bij te houden, iets wat hij soms uit het oog verloor vanwege zijn grote passie voor het creatieve werk. Ondanks de obstakels kijkt Tim met voldoening terug op zijn reis en is hij dankbaar voor de kansen die hij heeft gekregen om zijn talenten te ontwikkelen en prachtig werk te creëren.
 
-### Wat heeft hij besproken tijdens zijn presentatie?
+### Wat was besproken tijdens de presentatie?
 
 Tijdens zijn presentatie deelde Tim uitgebreid zijn levensverhaal, waarbij hij sprak over hoe hij zijn passie tijdens zijn studie wist om te zetten in een bloeiende carrière. Hij gaf waardevolle adviezen voor iedereen die overweegt om voor zichzelf te beginnen, en benadrukte het belang van ambitie, doorzettingsvermogen en het aangaan van uitdagingen in je werk. Tim illustreerde zijn verhaal met talloze voorbeelden van zijn eigen werk en vertelde vol trots over de samenwerkingen die hij heeft gehad met grote bedrijven.
 
 Zijn presentatie was niet alleen een terugblik op zijn eigen carrière, maar ook een bron van inspiratie voor anderen. Tim benadrukte dat het essentieel is om voortdurend te blijven leren en jezelf te blijven ontwikkelen, zowel op professioneel vlak als in samenwerking met anderen. Hij deelde niet alleen successen, maar ook de lessen die hij heeft geleerd van de uitdagingen die hij onderweg tegenkwam.
 
-### Wat heb je geleerd van zijn presentatie?
+### Wat heb ik geleerd van de presentatie?
 
 De presentatie van Tim Borst was voor mij een bron van enorme inspiratie en motivatie. Hij liet een indrukwekkende collectie van zijn werk zien, wat me diep raakte en me aanmoedigde om mijn eigen ambities na te streven. Tim sprak over het belang van voortdurende groei en ontwikkeling, niet alleen door je eigen vaardigheden te verbeteren, maar ook door effectief samen te werken met collega’s en vrienden.
 
