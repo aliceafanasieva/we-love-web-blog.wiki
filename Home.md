@@ -64,11 +64,9 @@ Hij heeft veel uitdagingen en waardevolle lessen gehad. Een van de belangrijkste
 
 ### Wat heb ik geleerd van de presentatie?
 
-De presentatie van Tim Borst was voor mij een bron van enorme inspiratie en motivatie. Hij liet een indrukwekkende collectie van zijn werk zien, wat me diep raakte en me aanmoedigde om mijn eigen ambities na te streven. Tim sprak over het belang van voortdurende groei en ontwikkeling, niet alleen door je eigen vaardigheden te verbeteren, maar ook door effectief samen te werken met collega’s en vrienden.
+Ik vond de presentatie van Tim heel motiverend en inspirerend. Hij liet een veel van zijn werk zien, wat me ook motiveerde om mijn eigen creativiteit te ontwikkelen. Tim sprak ook over het belang van voortdurende groei en ontwikkeling, niet alleen door je eigen vaardigheden te verbeteren, maar ook door effectief samen te werken met collega’s en vrienden, en daar moet ik ook meer aandacht aan besteden in de toekomst.
 
-Een van de meest waardevolle lessen die ik uit zijn presentatie haalde, was het belang van een brede visie hebben, met name op gebieden waar je misschien minder ervaring in hebt, zoals financiën. Het inzicht dat hij deelde over het belang van financiële controle en het sturen van offertes heeft me doen realiseren hoe belangrijk het is om naast je creatieve passie ook aandacht te besteden aan de zakelijke aspecten van je werk.
-
-Door Tim’s verhaal kreeg ik een veel duidelijker beeld van wat mijn toekomst na het afronden van mijn studie zou kunnen inhouden. Het hielp me niet alleen om de waarde van de expertise die ik al heb te waarderen, maar gaf me ook een duidelijker inzicht in hoe ik mijn eigen pad kan vormgeven en mijn carrière op een succesvolle manier kan ontwikkelen.
+Nog een andere interessante punt van deze presentatie was dat het erg belangrijk is om openminded te zijn, om een brede visie te hebben, met name op gebieden waar je misschien minder ervaring in hebt, zoals financiën. Het inzicht dat hij deelde over het belang van financiële controle en het sturen van offertes heeft me doen realiseren hoe belangrijk het is om naast je creatieve passie ook aandacht te besteden aan de zakelijke aspecten van je werk.
 
 ## Pre-CSS Day
 
