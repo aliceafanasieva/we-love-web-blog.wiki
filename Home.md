@@ -56,18 +56,6 @@ Er zijn dus veel verschillende toegankelijkheidsprincipes in code waar rekening 
 
 ![image](https://github.com/aliceafanasieva/we-love-web-blog/assets/66431299/ef921ebd-7c21-4784-911c-4535c012d3ec)
 
-## Tim Borst
-
-Na zijn afstuderen in 2006/2007 in Communicatie en Multimedia Design (CMD) besloot Tim zijn eigen eenmanszaak te starten in frontend development. Samen met een paar vrienden vond hij een betaalbare studio waar ze een goed samenwerkingsverband vormden. Tim vertelde in zijn verhaal dat hij aan het begin van zijn startup bijna elke opdracht die hem werd aangeboden ging nemen. Deze bereidheid om steeds 'ja' te zeggen, zorgde ervoor dat hij een uitgebreid klantenbase opbouwde en veel kansen kreeg om zijn vaardigheden te ontwikkelen. Samen met zijn vrienden erkende hij elkaars sterke punten en hielpen ze elkaar met verschillende projecten. Dit leidde uiteindelijk tot de oprichting van een agency, een gezamenlijk bedrijf dat uitgroeide tot een middelgroot bureau dat diensten leverde aan grote bedrijven zoals Audi.
-Hoewel Tim veel leerde en zijn bedrijf een succesvolle groei doormaakte, merkte hij na verloop van tijd dat hij steeds minder bezig was met de werkzaamheden die hem echt voldoening gaven. Deze realisatie bracht hem in 2019 tot een besluit om het bedrijf te verlaten en verder zelfstandig te gaan.
-Hij heeft veel uitdagingen en waardevolle lessen gehad. Een van de belangrijkste dingen die hij begreep, was het belang van het altijd opstellen en versturen van een offerte naar klanten. Daarnaast leerde hij dat het cruciaal is om de financiën goed bij te houden, iets wat hij soms uit het oog verloor vanwege zijn grote passie voor het creatieve werk. Ondanks de obstakels kijkt Tim met voldoening terug op zijn reis en is hij dankbaar voor de kansen die hij heeft gekregen om zijn talenten te ontwikkelen en door te groeien in creativiteit.
-
-### Wat heb ik geleerd van de presentatie?
-
-Ik vond de presentatie van Tim heel motiverend en inspirerend. Hij liet een veel van zijn werk zien, wat me ook motiveerde om mijn eigen creativiteit te ontwikkelen. Tim sprak ook over het belang van voortdurende groei en ontwikkeling, niet alleen door je eigen vaardigheden te verbeteren, maar ook door effectief samen te werken met collega’s en vrienden, en daar moet ik ook meer aandacht aan besteden in de toekomst.
-
-Nog een andere interessante punt van deze presentatie was dat het erg belangrijk is om openminded te zijn, om een brede visie te hebben, met name op gebieden waar je misschien minder ervaring in hebt, zoals financiën. Het inzicht dat hij deelde over het belang van financiële controle en het sturen van offertes heeft me doen realiseren hoe belangrijk het is om naast je creatieve passie ook aandacht te besteden aan de zakelijke aspecten van je werk.
-
 ## Pre-CSS Day
 
 
