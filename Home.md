@@ -16,41 +16,39 @@ Ik vond het erg leuk en hoopvol om te zien hoever je kan komen met een achtergro
 
 
 ## Jad Joubran
-[Jad Joubran](https://jadjoubran.io/) - onafhankelijke Javascript en web performance consultant, de oprichter van Interactive learning platform voor programmeren - heeft een presentatie gegeven over twee onderwerpen: hoe je eigen business moet starten en hoe je meer effectief kan leren.
-       
-### Build your business your way 
-Jad heeft eerst verteld hoe hij op het idee kwam om eigen business te gaan starten en waar je op moet letten bij dit besluit. Jad besloot om zijn eigen zaak te starten omdat hij heel graag iets zelf wilde doen en bijdragen aan samenleving. In zijn verhaal legde hij bijzondere nadruk op het feit dat het gebruik van feedback de beste manier is om verder te komen. Dat het niet nodig is om vanaf het allereerste begin een startup in zijn meest complete vorm te lanceren. Het is beter om klein te beginnen, te beginnen met basisfunctionaliteit en een eenvoudig concept, en gebruikers het product te laten testen. En breng op basis van de beoordelingen steeds opnieuw wijzigingen aan en verbeter zo uw product (website), waardoor de functionaliteit geleidelijk wordt gecompliceerd.  
-Hij vertelde ook over belangrijke principes van het starten van je zaak: 
-* Overtref de verwachtigen : verkoop voor $80, maar geef product met waarde van $100. Dit bouwt een goed en vast reputatie.
-* Mond-tot-mondreclame: daar kan geen enkele advertentie tegenop en dit helpt het beste om vaste klanten te krijgen, omdat men vindt echte review van bijvoorbeeld buurman veel waardevoller dan reclame op internet.
-* Geen advertenties, sla in het begin reclame over, omdat je jouw doelgroep nog niet goed kent.
-* Maak geen gebruik van affiliate marketing - advertentiemodel waarbij een bedrijf externe uitgevers compenseert om traffic of leads te genereren naar de producten en services van het bedrijf. De externe uitgevers zijn affiliates en de commissievergoeding stimuleert hen om manieren te vinden om het bedrijf te promoten. Dit neemt vertrouwen weg.
-* Wees niet te opdringerig, de klant mag zich niet onder druk gezet of gedwongen voelen om actie te ondernemen.
+[Jad Joubran](https://jadjoubran.io/) - een onafhankelijke JavaScript- en web performance consultant en oprichter van het interactieve leerplatform voor programmeren, heeft een boeiende presentatie gegeven over twee belangrijke onderwerpen: hoe je een eigen bedrijf start en hoe je efficiënter kunt leren.
 
-Jad raadt wel aan om de verwachtingen te overtreffen door een kwaliteitsproduct te produceren tegen hogere kosten dan de prijs. Hij adviseert zich te focussen op een positieve indruk van het product, want het meest waardevolle is wanneer jouw klant, door een positieve beoordeling, jouw product aanbeveelt aan andere klanten (zijn vrienden). Ook adviseert hij om de hoogste prioriteit te geven aan de kwaliteit van het product, omdat dit de basis is van correct en gewetensvol ondernemen. Ook adviseert hij om je niveau niet te overschatten, dit zul je in de toekomst niet meer kunnen volhouden. Dit kan leiden tot het verlies van klanten die zullen zien dat wat er in de eerste plaats was en de reden waarom ze bij u terechtkwamen, niet langer relevant is. Ook adviseert hij niet om winst na te jagen. Het belangrijkste is dat je geniet van het proces zelf, van het creëren van een kwaliteitsproduct waar klanten blij mee zullen zijn. Hij adviseert ook om het vertrouwen bij uw klanten op lange termijn te bevorderen en te behouden. Dit kan helpen als u besluit een nieuw project te lanceren: uw klanten zullen hierop overstappen omdat ze u vertrouwen.
+### Start your business your way
+Jad deelde zijn persoonlijke reis naar het starten van een eigen bedrijf en bood waardevolle inzichten voor iedereen die hetzelfde pad overweegt. Hij benadrukte dat het belangrijk is om klein te beginnen en je product stap voor stap te laten groeien. In plaats van te streven naar een perfect en compleet product bij de lancering, raadt Jad aan om te beginnen met een eenvoudig concept. Laat gebruikers je product testen en gebruik hun feedback om verbeteringen aan te brengen. Door deze iteratieve aanpak kan je product geleidelijk groeien in complexiteit en waarde.
 
-Jad heeft geadviseerd dit schema aan te houden: 
+Jad deelde ook enkele belangrijke principes voor het opstarten van een succesvolle onderneming:
 
-1. vorm idee   2. maak prototype   3. publish   4. verzamelen feedback   5. vorm nieuwe idee etc. . . 
+* Overtref de verwachtingen: Bied meer waarde dan wat je klanten verwachten. Als je een product verkoopt voor $80, zorg dan dat het voelt als $100. Dit bouwt een sterke en betrouwbare reputatie op.
 
-Jad raadt aan om niet te vergeten, dat het nooit goed genoeg zal zijn, er is altijd ruimte om door te groeien, een eindeloze cyclus. Er is bepaalde schoonheid in het hebben van beperkingen. Beperkingen zorgen ervoor dat je beter prioriteiten stelt. Besef dat er geen perfecte manier bestaat en gebruik je eigen manier en ontwikkel unieke stijl, iets wat je onderscheid van andere in jouw voordeel. 
+* Mond-tot-mondreclame: Dit is krachtiger dan welke advertentie dan ook. Echte beoordelingen van tevreden klanten, zoals buren of vrienden, zijn veel waardevoller dan betaalde advertenties.
+
+* Vermijd advertenties in het begin: Richt je eerst op het leren kennen van je doelgroep voordat je geld uitgeeft aan advertenties.
+
+* Wees voorzichtig met affiliate marketing: Hoewel dit een populair advertentiemodel is, kan het het vertrouwen van je klanten ondermijnen.
+
+* Wees niet opdringerig: Zorg ervoor dat klanten zich niet onder druk gezet voelen om actie te ondernemen. Bouw in plaats daarvan vertrouwen op door consistent kwaliteit te leveren.
+
+Jad benadrukte het belang van het creëren van een kwaliteitsproduct en het opbouwen van langdurig vertrouwen bij klanten. Hij adviseert om je niet te richten op snelle winst, maar om te genieten van het proces van het creëren van iets waardevols. Een duurzame klantrelatie is de sleutel tot succes; klanten die vertrouwen in je hebben, zullen eerder bereid zijn om over te stappen naar nieuwe projecten die je lanceert.
+
+Hij stelde een eenvoudig maar effectief stappenplan voor om een bedrijf op te bouwen:
+
+1. Vorm een idee.  2. Maak een prototype.  3.Publiceer het product.  4.Verzamel feedback.  5. Vorm een nieuw idee en herhaal het proces.
+
+Jad benadrukte dat het belangrijk is om te beseffen dat perfectie niet bestaat. Beperkingen helpen je om beter prioriteiten te stellen en je te concentreren op wat echt belangrijk is. Ontwikkel je eigen unieke stijl en onderscheid jezelf van de concurrentie door je eigen weg te volgen.
 
 ### Hoe leren we efficiënter?
+In het tweede deel van zijn presentatie sprak Jad over het leerproces en hoe je dit effectiever kunt maken. Hij beschreef leren als een cyclus die eruitziet als volgt:
 
-Jad heeft vervolgens veel verteld over het leren en de leerprocess, dat omvat: 
-* 
+1. Informatie verkrijgen.   2. Oplossingen uitproberen.  3. Fouten maken of het juiste antwoord bereiken.  4. Conclusies trekken.
 
-Leren is een cyclus dat ongeveer zo uitziet:
-1. informatie verkrijgen   2. oplossingen uitproberen   3. fouten maken / het juiste antwoord bereiken   4. conclusies trekken
+Jad benadrukte dat niet alle informatie die je leert, even goed blijft hangen. De lagen kennis die je niet regelmatig toepast, worden vaak snel vergeten. Om dit te voorkomen, raadt hij het gebruik van flashcards aan, die je helpen om belangrijke informatie te onthouden. Hij moedigt aan om nieuwe concepten direct toe te passen in projecten waar je aan werkt. Bijvoorbeeld, als je een nieuw JavaScript-concept leert, probeer het dan meteen te gebruiken in een project om het beter te verankeren in je geheugen.
 
-<img width="1062" alt="image" src="https://github.com/user-attachments/assets/523a05db-5e22-4467-817d-eae18f1e9b92">  
-
-_Ter illustratie van echte leerprocess is bovenstaande diagram heel waardevol._
-
-Informatie die je krijgt bestaat uit lagen. De laagste van die lagen worden het vaakst vergeten, omdat je niet terugkomt op dat kennis en dus het niet nodig heeft. Jad raadt aan, om de informatie beter te blijven hangen de flashcards te gebruiken. Flashcards helpen je met het herinneren van informatie, probeer de informatie ook gelijk in te zetten in bepaalde actie. Bijvoorbeeld, als je Javascript theorie leert - gebruik de nieuwe concept gelijk in de project waar je bezig mee bent. Dit helpt om de informatie beter te versterken in je geheugen. 
-
-Jan raadt ook aan om niet te vergeten om pauzes te nemen en goed te slapen. Dit helpt juist om je leervermogen te vergroten en voorkomt burnouts. 
-
+Daarnaast herinnerde Jad aan het belang van pauzes nemen en goed slapen. Dit bevordert niet alleen je leervermogen, maar voorkomt ook burnouts, waardoor je op de lange termijn effectiever kunt blijven leren en werken.
 
 
 ## Fenna de Wilde
