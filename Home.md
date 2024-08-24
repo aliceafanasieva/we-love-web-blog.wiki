@@ -33,7 +33,7 @@ Jan heeft geadviseerd dit schema aan te houden:
 
 **Verzamel feedback -> idee -> prototype -> publish -> verzamelen feedback ... etc. **  
 
-Jan raadt aan om niet te vergeten, dat het nooit goed genoeg zal zijn, er is altijd ruimte om door te groeien, een eindeloze cyclus. Er is bepaalde schoonheid in het hebben van beperkingen. Beperkingen zorgen ervoor dat je beter prioriteiten stelt. Besef dat er geen perfecte manier bestaat en gebruik je eigen manier en ontwikkel unieke stijl, iets wat je onderscheid van andere als jouw voordeel. 
+Jan raadt aan om niet te vergeten, dat het nooit goed genoeg zal zijn, er is altijd ruimte om door te groeien, een eindeloze cyclus. Er is bepaalde schoonheid in het hebben van beperkingen. Beperkingen zorgen ervoor dat je beter prioriteiten stelt. Besef dat er geen perfecte manier bestaat en gebruik je eigen manier en ontwikkel unieke stijl, iets wat je onderscheid van andere in jouw voordeel. 
 
 ### Leren
 
