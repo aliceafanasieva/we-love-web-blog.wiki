@@ -37,7 +37,7 @@ Deze twee artikelen hebben een gemeenschappelijk gedachte over de belang van de 
 
 
 
-# Container Queries
+# GSAP
 
 
 
