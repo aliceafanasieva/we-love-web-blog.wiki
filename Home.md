@@ -27,15 +27,30 @@ Hij vertelde ook over belangrijke principes van het starten van je zaak:
 * Maak geen gebruik van affiliate marketing - advertentiemodel waarbij een bedrijf externe uitgevers compenseert om traffic of leads te genereren naar de producten en services van het bedrijf. De externe uitgevers zijn affiliates en de commissievergoeding stimuleert hen om manieren te vinden om het bedrijf te promoten. Dit neemt vertrouwen weg.
 * Wees niet te opdringerig, de klant mag zich niet onder druk gezet of gedwongen voelen om actie te ondernemen.
 
-Jan raadt wel aan om de verwachtingen te overtreffen door een kwaliteitsproduct te produceren tegen hogere kosten dan de prijs. Hij adviseert zich te focussen op een positieve indruk van het product, want het meest waardevolle is wanneer jouw klant, door een positieve beoordeling, jouw product aanbeveelt aan andere klanten (zijn vrienden). Ook adviseert hij om de hoogste prioriteit te geven aan de kwaliteit van het product, omdat dit de basis is van correct en gewetensvol ondernemen. Ook adviseert hij om je niveau niet te overschatten, dit zul je in de toekomst niet meer kunnen volhouden. Dit kan leiden tot het verlies van klanten die zullen zien dat wat er in de eerste plaats was en de reden waarom ze bij u terechtkwamen, niet langer relevant is. Ook adviseert hij niet om winst na te jagen. Het belangrijkste is dat je geniet van het proces zelf, van het creëren van een kwaliteitsproduct waar klanten blij mee zullen zijn. Hij adviseert ook om het vertrouwen bij uw klanten op lange termijn te bevorderen en te behouden. Dit kan helpen als u besluit een nieuw project te lanceren: uw klanten zullen hierop overstappen omdat ze u vertrouwen.
+Jad raadt wel aan om de verwachtingen te overtreffen door een kwaliteitsproduct te produceren tegen hogere kosten dan de prijs. Hij adviseert zich te focussen op een positieve indruk van het product, want het meest waardevolle is wanneer jouw klant, door een positieve beoordeling, jouw product aanbeveelt aan andere klanten (zijn vrienden). Ook adviseert hij om de hoogste prioriteit te geven aan de kwaliteit van het product, omdat dit de basis is van correct en gewetensvol ondernemen. Ook adviseert hij om je niveau niet te overschatten, dit zul je in de toekomst niet meer kunnen volhouden. Dit kan leiden tot het verlies van klanten die zullen zien dat wat er in de eerste plaats was en de reden waarom ze bij u terechtkwamen, niet langer relevant is. Ook adviseert hij niet om winst na te jagen. Het belangrijkste is dat je geniet van het proces zelf, van het creëren van een kwaliteitsproduct waar klanten blij mee zullen zijn. Hij adviseert ook om het vertrouwen bij uw klanten op lange termijn te bevorderen en te behouden. Dit kan helpen als u besluit een nieuw project te lanceren: uw klanten zullen hierop overstappen omdat ze u vertrouwen.
 
-Jan heeft geadviseerd dit schema aan te houden: 
+Jad heeft geadviseerd dit schema aan te houden: 
 
-**Verzamel feedback -> idee -> prototype -> publish -> verzamelen feedback ... etc. **  
+1. vorm idee   2. maak prototype   3. publish   4. verzamelen feedback   5. vorm nieuwe idee etc. . . 
 
-Jan raadt aan om niet te vergeten, dat het nooit goed genoeg zal zijn, er is altijd ruimte om door te groeien, een eindeloze cyclus. Er is bepaalde schoonheid in het hebben van beperkingen. Beperkingen zorgen ervoor dat je beter prioriteiten stelt. Besef dat er geen perfecte manier bestaat en gebruik je eigen manier en ontwikkel unieke stijl, iets wat je onderscheid van andere in jouw voordeel. 
+Jad raadt aan om niet te vergeten, dat het nooit goed genoeg zal zijn, er is altijd ruimte om door te groeien, een eindeloze cyclus. Er is bepaalde schoonheid in het hebben van beperkingen. Beperkingen zorgen ervoor dat je beter prioriteiten stelt. Besef dat er geen perfecte manier bestaat en gebruik je eigen manier en ontwikkel unieke stijl, iets wat je onderscheid van andere in jouw voordeel. 
 
-### Leren
+### Hoe leren we efficiënter?
+
+Jad heeft vervolgens veel verteld over het leren en de leerprocess, dat omvat: 
+* 
+
+Leren is een cyclus dat ongeveer zo uitziet:
+1. informatie verkrijgen   2. oplossingen uitproberen   3. fouten maken / het juiste antwoord bereiken   4. conclusies trekken
+
+<img width="1062" alt="image" src="https://github.com/user-attachments/assets/523a05db-5e22-4467-817d-eae18f1e9b92">  
+
+_Ter illustratie van echte leerprocess is bovenstaande diagram heel waardevol._
+
+Informatie die je krijgt bestaat uit lagen. De laagste van die lagen worden het vaakst vergeten, omdat je niet terugkomt op dat kennis en dus het niet nodig heeft. Jad raadt aan, om de informatie beter te blijven hangen de flashcards te gebruiken. Flashcards helpen je met het herinneren van informatie, probeer de informatie ook gelijk in te zetten in bepaalde actie. Bijvoorbeeld, als je Javascript theorie leert - gebruik de nieuwe concept gelijk in de project waar je bezig mee bent. Dit helpt om de informatie beter te versterken in je geheugen. 
+
+Jan raadt ook aan om niet te vergeten om pauzes te nemen en goed te slapen. Dit helpt juist om je leervermogen te vergroten en voorkomt burnouts. 
+
 
 
 ## Fenna de Wilde
