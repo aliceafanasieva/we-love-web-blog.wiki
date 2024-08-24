@@ -23,25 +23,17 @@ Jad heeft eerst verteld hoe hij op het idee kwam om eigen business te gaan start
 Hij vertelde ook over belangrijke principes van het starten van je zaak: 
 * Overtref de verwachtigen : verkoop voor $80, maar geef product met waarde van $100. Dit bouwt een goed en vast reputatie.
 * Mond-tot-mondreclame: daar kan geen enkele advertentie tegenop en dit helpt het beste om vaste klanten te krijgen, omdat men vindt echte review van bijvoorbeeld buurman veel waardevoller dan reclame op internet.
-* Geen advertenties
-* 
-
-
-
-
-
-
- 
-Jan heeft ook bepaalde punten aangegeven, die je moet vermijden:  
-* Betaal niet voor ads: klanten skippen ads, ads zijn storend bij gebruikservaring en geven negatieve associatie met jouw project. 
-* Ga geen gebruik maken van marketing trucs zoals black friday kortingen, clickbaits etc.
-* Geef de klant geen valse verwachtingen. 
+* Geen advertenties, sla in het begin reclame over, omdat je jouw doelgroep nog niet goed kent.
+* Maak geen gebruik van affiliate marketing - advertentiemodel waarbij een bedrijf externe uitgevers compenseert om traffic of leads te genereren naar de producten en services van het bedrijf. De externe uitgevers zijn affiliates en de commissievergoeding stimuleert hen om manieren te vinden om het bedrijf te promoten. Dit neemt vertrouwen weg.
+* Wees niet te opdringerig, de klant mag zich niet onder druk gezet of gedwongen voelen om actie te ondernemen.
 
 Jan raadt wel aan om de verwachtingen te overtreffen door een kwaliteitsproduct te produceren tegen hogere kosten dan de prijs. Hij adviseert zich te focussen op een positieve indruk van het product, want het meest waardevolle is wanneer jouw klant, door een positieve beoordeling, jouw product aanbeveelt aan andere klanten (zijn vrienden). Ook adviseert hij om de hoogste prioriteit te geven aan de kwaliteit van het product, omdat dit de basis is van correct en gewetensvol ondernemen. Ook adviseert hij om je niveau niet te overschatten, dit zul je in de toekomst niet meer kunnen volhouden. Dit kan leiden tot het verlies van klanten die zullen zien dat wat er in de eerste plaats was en de reden waarom ze bij u terechtkwamen, niet langer relevant is. Ook adviseert hij niet om winst na te jagen. Het belangrijkste is dat je geniet van het proces zelf, van het creëren van een kwaliteitsproduct waar klanten blij mee zullen zijn. Hij adviseert ook om het vertrouwen bij uw klanten op lange termijn te bevorderen en te behouden. Dit kan helpen als u besluit een nieuw project te lanceren: uw klanten zullen hierop overstappen omdat ze u vertrouwen.
 
 Jan heeft geadviseerd dit schema aan te houden: 
 
 **Verzamel feedback -> idee -> prototype -> publish -> verzamelen feedback ... etc. **  
+
+Jan raadt aan om niet te vergeten, dat het nooit goed genoeg zal zijn, er is altijd ruimte om door te groeien, een eindeloze cyclus. 
 
 ### Leren
 
