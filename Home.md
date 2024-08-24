@@ -16,9 +16,22 @@ Ik vond het erg leuk en hoopvol om te zien hoever je kan komen met een achtergro
 
 
 ## Jad Joubran
-**Jad Joubran** - de oprichter van Interactive learning platform voor programmeren - heeft een presentatie gegeven over twee onderwerpen: hoe je eigen business moet starten en hoe je meer effectief kan leren.       
-**Eigen business starten**  
-Jad heeft eerst verteld hoe hij op het idee kwam om eigen business te gaan starten en hoe het slimst zal zijn als iemand dit idee krijgt. In zijn verhaal legde hij bijzondere nadruk op het feit dat het gebruik van zijn feedback de beste manier is om verder te komen. Dat het niet nodig is om vanaf het allereerste begin een startup in zijn meest complete vorm te lanceren. Het is beter om klein te beginnen, te beginnen met basisfunctionaliteit en een eenvoudig concept, en gebruikers het product te laten testen. En breng op basis van de beoordelingen steeds opnieuw wijzigingen aan en verbeter zo uw product (website), waardoor de functionaliteit geleidelijk wordt gecompliceerd.   
+[Jad Joubran](https://jadjoubran.io/) - onafhankelijke Javascript en web performance consultant, de oprichter van Interactive learning platform voor programmeren - heeft een presentatie gegeven over twee onderwerpen: hoe je eigen business moet starten en hoe je meer effectief kan leren.
+       
+### Build your business your way 
+Jad heeft eerst verteld hoe hij op het idee kwam om eigen business te gaan starten en waar je op moet letten bij dit besluit. Jad besloot om zijn eigen zaak te starten omdat hij heel graag iets zelf wilde doen en bijdragen aan samenleving. In zijn verhaal legde hij bijzondere nadruk op het feit dat het gebruik van feedback de beste manier is om verder te komen. Dat het niet nodig is om vanaf het allereerste begin een startup in zijn meest complete vorm te lanceren. Het is beter om klein te beginnen, te beginnen met basisfunctionaliteit en een eenvoudig concept, en gebruikers het product te laten testen. En breng op basis van de beoordelingen steeds opnieuw wijzigingen aan en verbeter zo uw product (website), waardoor de functionaliteit geleidelijk wordt gecompliceerd.  
+Hij vertelde ook over belangrijke principes van het starten van je zaak: 
+* Overtref de verwachtigen : verkoop voor $80, maar geef product met waarde van $100. Dit bouwt een goed en vast reputatie.
+* Mond-tot-mondreclame: daar kan geen enkele advertentie tegenop en dit helpt het beste om vaste klanten te krijgen, omdat men vindt echte review van bijvoorbeeld buurman veel waardevoller dan reclame op internet.
+* Geen advertenties
+* 
+
+
+
+
+
+
+ 
 Jan heeft ook bepaalde punten aangegeven, die je moet vermijden:  
 * Betaal niet voor ads: klanten skippen ads, ads zijn storend bij gebruikservaring en geven negatieve associatie met jouw project. 
 * Ga geen gebruik maken van marketing trucs zoals black friday kortingen, clickbaits etc.
@@ -29,6 +42,8 @@ Jan raadt wel aan om de verwachtingen te overtreffen door een kwaliteitsproduct 
 Jan heeft geadviseerd dit schema aan te houden: 
 
 **Verzamel feedback -> idee -> prototype -> publish -> verzamelen feedback ... etc. **  
+
+### Leren
 
 
 ## Fenna de Wilde
