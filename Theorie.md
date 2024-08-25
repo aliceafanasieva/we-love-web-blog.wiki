@@ -46,13 +46,10 @@ Ik ga dieper in de inhoud van beide artikelen, en daarna ga ik ze vergelijken op
 
 
 ## A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences  
-Esthetische verfraaiingen van UI kunnen slechts oppervlakkig plezier bieden aan de gebruiker. Echte voldoening ontstaat pas in interfaces die functioneel, betrouwbaar en gebruiksvriendelijk zijn.
+In dit artikel reflecteert Therese op definitie van 'gebruiksplezier', verteld over de onderscheid tussen twee soorten plezier: oppervlakkig en diep, en probeert antwoord te geven op de vraag of plezier de moeite waard is om na te streven.
 
-В этой статье мы постараемся дать определение понятию «удовольствие пользователя», провести различие между двумя типами удовольствия: поверхностным и глубоким, а также дать некоторое представление о том, стоит ли стремиться к удовольствию.
-
+Therese beweert: esthetische verfraaiingen van UI kunnen slechts oppervlakkig plezier bieden aan de gebruiker. Echte voldoening ontstaat pas in interfaces die functioneel, betrouwbaar en gebruiksvriendelijk zijn.
 Het is moeilijk om user 'delight' te definiëren omdat de prettige ervaring van de gebruiker hoeft niet per se te worden uitgedrukt, door bijvoorbeeld heel opvallende en mooie design. Plezier kan worden uitgedrukt als bepaalde ervaring verrassend is voor  de gebruiker, maar vaak valt de prettige interface dat voldoet aan de verwachtingen, niet op als 'plezierlijk'. 
-
-De vraag die ze stelt in dit artikel : 'Является ли создание восторга целью, достойной времени и внимания дизайнеров?'. 
 
 <h3>Hiërarchie van gebruikersbehoeften</h3>
 Therese Fessenden begint haar artikel met vertellen over de Aarron Walter's Hierarchy of User Needs pyramide, waar de functional en reliable op de bodem van de piramide staat, en de pleasurable op de top. 
