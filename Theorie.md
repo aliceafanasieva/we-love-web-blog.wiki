@@ -53,7 +53,10 @@ Ik ga dieper in de inhoud van beide artikelen, en daarna ga ik ze vergelijken op
 ## Artikel  
 Esthetische verfraaiingen van UI kunnen slechts oppervlakkig plezier bieden aan de gebruiker. Echte voldoening ontstaat pas in interfaces die functioneel, betrouwbaar en gebruiksvriendelijk zijn.
 
+В этой статье мы постараемся дать определение понятию «удовольствие пользователя», провести различие между двумя типами удовольствия: поверхностным и глубоким, а также дать некоторое представление о том, стоит ли стремиться к удовольствию.
 
+
+Het is moeilijk om user delight te definiëren omdat de prettige ervaring van de gebruiker hoeft niet per se te worden uitgedrukt, door bijvoorbeeld heel opvallende en mooie design. Plezier kan worden uitgedrukt als bepaalde ervaring verrassend is voor  de gebruiker, maar vaak valt de prettige interface dat voldoet aan de verwachtingen, niet op als 'plezierlijk'. 
 
 
 
