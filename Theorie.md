@@ -66,8 +66,8 @@ Theorie van Walter duidt dus op, dat de product esthetisch en pleziervol kan zij
 
 Therese beweert, dat er twee lagen van plezier bestaan, die de gebruikers van een interface kunnen ervaren: oppervlakkig en diep. 
 
-Oppervlakkig plezier is lokaal, meestal afkomstig van bepaalde uitgesloten eigenschappen van de interface, zoals: leuke animaties, microinteracties etc. Ze kunnen groot indruk maken op de gebruiker van 'delightful' ervaring, in een stereotypische begrip van prettigheid van de interface. Maar oppervlakkig effect van plezier is nutteloos, wanneer de basis van de product (hiërarchie van gebruikersbehoeften) niet ideaal is. 
+Oppervlakkig plezier is lokaal, meestal afkomstig van bepaalde uitgesloten eigenschappen van de interface, zoals: leuke animaties, microinteracties etc. Ze kunnen groot indruk maken op de gebruiker van 'delightful' ervaring, in een stereotypische begrip van prettigheid van de interface. Maar oppervlakkig effect van plezier is nutteloos, wanneer de basis van de product (hiërarchie van gebruikersbehoeften) niet ideaal is. Gebruikers kunnen vaak een oppervlakkig plezier krijgen op een website, terwijl hun hele gebruikservaring slecht zal blijven.
 
-Diep plezier 
+Diep plezier in tegenstelling is een gevoel van het geheel, en komt pas wanneer alle gebruikersbehoeften zijn gesloten. Dit gevoel van diepe genot valt weinig op voor de gewone gebruiker en is minder indrukwekkend, maar is veel meer waardevol. Gebruiker ervaart diep genot van zijn ervaring, wanneer er geen storing is in zogenaamd 'flow' - gebruiker kan zijn doelen bereiken zonder storing en afleiding. Gebruikers, die een diep plezier ervaren door een interface, zullen dit product eerder aanraden aan andere potentiële gebruikers. 
 
 
