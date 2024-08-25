@@ -44,7 +44,8 @@ Deze twee artikelen hebben een gemeenschappelijk gedachte over de belang van de 
 
 # Usability en User Delight
 
-Ik heb twee artikelen gelezen met soortgelijke thema: User Experience en Esthethiek. 
+### Introductie
+Ik heb twee artikelen gelezen met soortgelijke thema: User Experience en Esthethiek. In de eerste 
 
 Esthetische verfraaiingen van UI kunnen slechts oppervlakkig plezier bieden aan de gebruiker. Echte voldoening ontstaat pas in interfaces die functioneel, betrouwbaar en gebruiksvriendelijk zijn.
 
