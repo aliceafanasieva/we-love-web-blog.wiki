@@ -37,22 +37,18 @@ Deze twee artikelen hebben een gemeenschappelijk gedachte over de belang van de 
 
 
 
-# Usability en User Delight
+<h1>Usability en User Delight</h1>
 
-## Introductie
-Ik heb twee artikelen gelezen met soortgelijke thema: User Experience en Esthethiek. De eerste artikel van Therese Fessenden 'A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences' uit 2017 gaat over plezier die de gebruiker ervaart door esthetische verfraaiingen en of het zo grote aandacht van ontwerper waard is, en in de andere artikel van Kate Moran 'The Aesthetic-Usability Effect' uit 2024 verteld ze over hoe visueel esthetische interface invloed heeft op de visie van de gebruiker op zijn gebruikservaring. 
+<h2>Introductie</h2>
+Ik heb twee artikelen gelezen die beide ingaan op thema’s rond gebruikerservaring (User Experience, UX) en esthetiek. Het eerste artikel, geschreven door Therese Fessenden in 2017, getiteld 'A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences', onderzoekt in hoeverre esthetische verfraaiingen bijdragen aan gebruikersplezier en of deze de aandacht van ontwerpers waard zijn. Het tweede artikel, van Kate Moran uit 2024, getiteld 'The Aesthetic-Usability Effect', gaat in op hoe een visueel aantrekkelijke interface de perceptie van de gebruiker beïnvloedt en zijn gebruikservaring kleurt met voordelen en nadelen daarvan.<br><br>
+Ik ga dieper in op de inhoud van beide artikelen en vergelijk de belangrijkste inzichten. Dit is vooral interessant omdat het veld van UI en UX in de afgelopen jaren aanzienlijk is geëvolueerd. Ik ben benieuwd of deze veranderingen ook zichtbaar zijn in de aanpak en conclusies van deze twee artikelen.
 
-Ik ga dieper in de inhoud van beide artikelen, en daarna ga ik ze vergelijken op verschillen, want het is vooral interessant omdat de veld van UI en UX veel is veranderd van 2017 ten opzichte van nu, en interessant of die verschillen ook te opmerken zijn bij het vergelijken van deze artikelen. 
-
-
-## A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences  
-In dit artikel reflecteert Therese op definitie van 'gebruiksplezier', verteld over de onderscheid tussen twee soorten plezier: oppervlakkig en diep, en probeert antwoord te geven op de vraag of plezier de moeite waard is om na te streven.
-
-Therese beweert: esthetische verfraaiingen van UI kunnen slechts oppervlakkig plezier bieden aan de gebruiker. Echte voldoening ontstaat pas in interfaces die functioneel, betrouwbaar en gebruiksvriendelijk zijn.
-Het is moeilijk om user 'delight' te definiëren omdat de prettige ervaring van de gebruiker hoeft niet per se te worden uitgedrukt, door bijvoorbeeld heel opvallende en mooie design. Plezier kan worden uitgedrukt als bepaalde ervaring verrassend is voor  de gebruiker, maar vaak valt de prettige interface dat voldoet aan de verwachtingen, niet op als 'plezierlijk'. 
+<h2>A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences</h2>
+Therese Fessenden onderzoekt in haar artikel de definitie van gebruikersplezier en maakt daarbij onderscheid tussen twee vormen van plezier: oppervlakkig en diep. Ze probeert antwoord te geven op de vraag of het streven naar gebruikersplezier de moeite waard is voor ontwerpers.<br>
+Therese stelt dat esthetische verfraaiingen in de gebruikersinterface slechts oppervlakkig plezier kunnen bieden. Echte voldoening, of diep plezier, ontstaat pas wanneer een interface functioneel, betrouwbaar en gebruiksvriendelijk is. Ze benadrukt dat prettige ervaringen vaak onopgemerkt blijven als de interface eenvoudig en aan de verwachtingen voldoet, terwijl juist deze vorm van genot de meest waardevolle is. 
 
 <h3>Hiërarchie van gebruikersbehoeften</h3>
-Therese Fessenden begint haar artikel met vertellen over de Aarron Walter's Hierarchy of User Needs pyramide, waar de functional en reliable op de bodem van de piramide staat, en de pleasurable op de top. 
+Fessenden gebruikt Aarron Walter’s Hierarchy of User Needs om haar punt te illustreren. In deze piramide staan functionaliteit en betrouwbaarheid aan de basis, met genot als de top.
 <br>
 Het product moet in de eerste plaats functioneel en bruikbaar zijn, anders voegt de esthetische kant daarvan nooit iets toe aan de waardevolle ervaring van de gebruiker. Zonder functioneel en betrouwbaar aspect van de interface kunnen de behoeftes van de gebruiker van een website of een app nooit kwalitatief worden vervuld. Als de functionaliteit en betrouwbaarheid er zijn, moet interface ook makkelijk zijn in gebruik: die moet niet veel moeite vragen van de gebruiker om al zijn functies uitzoeken en begrijpen. Met alles voldaan, kan de gebruiker de mooie en prachtige kant van de interface waarderen. 
 <br>
@@ -87,3 +83,6 @@ Wat helpt om dit situatie tegen te gaan, is observeren wat de tester doet, en of
 
 <h3>Conclusie</h3>
 De artikel wordt afgesloten met samenvatting, dat de visueel aantrekkelijke interfaces zijn erg belangrijk en geven aan de gebruikers de indruk dat uw site er ordelijk, goed ontworpen en professioneel uitziet. Gebruikers zijn ook meer geduldiger voor kleine nadelen op mooie websites, maar je mag dit niet misbruiken en de esthetiek moet altijd worden ondersteund door goede functionaliteit. Ook raadt Kate aan om voorbeelden van de aesthetic-usability effect in jouw gebruikersonderzoek identificeren, door te observeren wat jouw gebruikers doen en te luisteren naar wat ze zeggen. 
+
+<h2>Vergelijking van beide artikelen</h2>
+Beide artikelen behandelen het thema van gebruikerservaring en esthetiek vanuit verschillende invalshoeken, maar komen tot vergelijkbare conclusies. Zowel Fessenden als Moran benadrukken dat esthetiek weliswaar belangrijk is, maar dat het nooit ten koste mag gaan van functionaliteit en bruikbaarheid. Terwijl Fessenden zich richt op de hiërarchie van gebruikersbehoeften en het onderscheid tussen oppervlakkig en diep plezier, legt Moran de nadruk op het aesthetic-usability effect en de invloed van visueel ontwerp op de perceptie van de gebruiker.<br><br>Ondanks het tijdsverschil tussen de twee artikelen, spreken ze elkaar niet tegen. Integendeel, ze bevestigen elkaar: esthetiek kan gebruikerservaringen verrijken, maar functionele en bruikbare interfaces vormen de basis voor echte tevredenheid. Beide auteurs onderstrepen het belang van een gebalanceerde aanpak waarin vorm en functie hand in hand gaan.
