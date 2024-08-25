@@ -55,8 +55,8 @@ Esthetische verfraaiingen van UI kunnen slechts oppervlakkig plezier bieden aan 
 
 В этой статье мы постараемся дать определение понятию «удовольствие пользователя», провести различие между двумя типами удовольствия: поверхностным и глубоким, а также дать некоторое представление о том, стоит ли стремиться к удовольствию.
 
-
 Het is moeilijk om user delight te definiëren omdat de prettige ervaring van de gebruiker hoeft niet per se te worden uitgedrukt, door bijvoorbeeld heel opvallende en mooie design. Plezier kan worden uitgedrukt als bepaalde ervaring verrassend is voor  de gebruiker, maar vaak valt de prettige interface dat voldoet aan de verwachtingen, niet op als 'plezierlijk'. 
 
+De vraag die ze stelt in dit artikel : 'Является ли создание восторга целью, достойной времени и внимания дизайнеров?'. 
 
-
+ Therese komt hier op de Aarron Walter's Hierarchy of User Needs piramide, waar de functional en reliable op de bodem van de piramide staat, en de pleasurable op de top. Zonder functional en reliable kunnen de behoeftes van de gebruiker van een website of een app nooit kwalitatief worden vervuld. 
