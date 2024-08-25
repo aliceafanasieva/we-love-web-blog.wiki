@@ -40,9 +40,9 @@ Deze twee artikelen hebben een gemeenschappelijk gedachte over de belang van de 
 # Usability en User Delight
 
 ## Introductie
-Ik heb twee artikelen gelezen met soortgelijke thema: User Experience en Esthethiek. In de eerste artikel van Therese Fessenden 'A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences' uit 2017 _________________  , en in de andere artikel van Kate Moran 'The Aesthetic-Usability Effect' uit 2024 verteld ze in tegenstelling ________________ . 
+Ik heb twee artikelen gelezen met soortgelijke thema: User Experience en Esthethiek. De eerste artikel van Therese Fessenden 'A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences' uit 2017 gaat over plezier die de gebruiker ervaart door esthetische verfraaiingen en of het zo grote aandacht van ontwerper waard is, en in de andere artikel van Kate Moran 'The Aesthetic-Usability Effect' uit 2024 verteld ze over hoe visueel esthetische interface invloed heeft op de visie van de gebruiker op zijn gebruikservaring. 
 
-Ik ga dieper in de inhoud van beide artikelen, en daarna ga ik ze vergelijken op verschillen, want het is vooral interessant omdat de veld van UI en UX veel is veranderd van 2017 ten opzichte van nu, en interessant of die verschillen ook te opmerken zijn bij het vergelijken van dezew artikelen. 
+Ik ga dieper in de inhoud van beide artikelen, en daarna ga ik ze vergelijken op verschillen, want het is vooral interessant omdat de veld van UI en UX veel is veranderd van 2017 ten opzichte van nu, en interessant of die verschillen ook te opmerken zijn bij het vergelijken van deze artikelen. 
 
 
 ## A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences  
@@ -50,7 +50,7 @@ Esthetische verfraaiingen van UI kunnen slechts oppervlakkig plezier bieden aan 
 
 В этой статье мы постараемся дать определение понятию «удовольствие пользователя», провести различие между двумя типами удовольствия: поверхностным и глубоким, а также дать некоторое представление о том, стоит ли стремиться к удовольствию.
 
-Het is moeilijk om user delight te definiëren omdat de prettige ervaring van de gebruiker hoeft niet per se te worden uitgedrukt, door bijvoorbeeld heel opvallende en mooie design. Plezier kan worden uitgedrukt als bepaalde ervaring verrassend is voor  de gebruiker, maar vaak valt de prettige interface dat voldoet aan de verwachtingen, niet op als 'plezierlijk'. 
+Het is moeilijk om user 'delight' te definiëren omdat de prettige ervaring van de gebruiker hoeft niet per se te worden uitgedrukt, door bijvoorbeeld heel opvallende en mooie design. Plezier kan worden uitgedrukt als bepaalde ervaring verrassend is voor  de gebruiker, maar vaak valt de prettige interface dat voldoet aan de verwachtingen, niet op als 'plezierlijk'. 
 
 De vraag die ze stelt in dit artikel : 'Является ли создание восторга целью, достойной времени и внимания дизайнеров?'. 
 
