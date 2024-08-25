@@ -54,24 +54,29 @@ Het is moeilijk om user delight te definiëren omdat de prettige ervaring van de
 
 De vraag die ze stelt in dit artikel : 'Является ли создание восторга целью, достойной времени и внимания дизайнеров?'. 
 
-### Hiërarchie van gebruikersbehoeften
-
-Therese komt eerst terug op de Aarron Walter's Hierarchy of User Needs pyramide, waar de functional en reliable op de bodem van de piramide staat, en de pleasurable op de top. 
-
+<h3>Hiërarchie van gebruikersbehoeften</h3>
+Therese Fessenden begint haar artikel met vertellen over de Aarron Walter's Hierarchy of User Needs pyramide, waar de functional en reliable op de bodem van de piramide staat, en de pleasurable op de top. 
+<br>
 Het product moet in de eerste plaats functioneel en bruikbaar zijn, anders voegt de esthetische kant daarvan nooit iets toe aan de waardevolle ervaring van de gebruiker. Zonder functioneel en betrouwbaar aspect van de interface kunnen de behoeftes van de gebruiker van een website of een app nooit kwalitatief worden vervuld. Als de functionaliteit en betrouwbaarheid er zijn, moet interface ook makkelijk zijn in gebruik: die moet niet veel moeite vragen van de gebruiker om al zijn functies uitzoeken en begrijpen. Met alles voldaan, kan de gebruiker de mooie en prachtige kant van de interface waarderen. 
-
+<br>
 Theorie van Walter duidt dus op, dat de product esthetisch en pleziervol kan zijn, als het goed bruikbaar is voor de user.
-
-### Oppervlakkig en diep plezier
-
+<br>
+<h3>Oppervlakkig en diep plezier</h3>
 Therese beweert, dat er twee lagen van plezier bestaan, die de gebruikers van een interface kunnen ervaren: oppervlakkig en diep. 
-
-Oppervlakkig plezier is lokaal, meestal afkomstig van bepaalde uitgesloten eigenschappen van de interface, zoals: leuke animaties, microinteracties etc. Ze kunnen groot indruk maken op de gebruiker van 'delightful' ervaring, in een stereotypische begrip van prettigheid van de interface. Maar oppervlakkig effect van plezier is nutteloos, wanneer de basis van de product (hiërarchie van gebruikersbehoeften) niet ideaal is. Gebruikers kunnen vaak een oppervlakkig plezier krijgen op een website, terwijl hun hele gebruikservaring slecht zal blijven.
-
-Diep plezier in tegenstelling is een gevoel van het geheel, en komt pas wanneer alle gebruikersbehoeften zijn gesloten. Dit gevoel van diepe genot valt weinig op voor de gewone gebruiker en is minder indrukwekkend, maar is veel meer waardevol. Gebruiker ervaart diep genot van zijn ervaring, wanneer er geen storing is in zogenaamd 'flow' - gebruiker kan zijn doelen bereiken zonder storing en afleiding. Gebruikers, die een diep plezier ervaren door een interface, zullen dit product eerder aanraden aan andere potentiële gebruikers. 
+<br><br>
+<b>Oppervlakkig plezier</b> is lokaal, meestal afkomstig van bepaalde uitgesloten eigenschappen van de interface, zoals: leuke animaties, microinteracties etc. Ze kunnen groot indruk maken op de gebruiker van 'delightful' ervaring, in een stereotypische begrip van prettigheid van de interface. Maar oppervlakkig effect van plezier is nutteloos, wanneer de basis van de product (hiërarchie van gebruikersbehoeften) niet ideaal is. Gebruikers kunnen vaak een oppervlakkig plezier krijgen op een website, terwijl hun hele gebruikservaring slecht zal blijven.
+<br><br>
+<b>Diep plezier</b> in tegenstelling is een gevoel van het geheel, en komt pas wanneer alle gebruikersbehoeften zijn gesloten. Dit gevoel van diepe genot valt weinig op voor de gewone gebruiker en is minder indrukwekkend, maar is veel meer waardevol. Gebruiker ervaart diep genot van zijn ervaring, wanneer er geen storing is in zogenaamd 'flow' - gebruiker kan zijn doelen bereiken zonder storing en afleiding. Gebruikers, die een diep plezier ervaren door een interface, zullen dit product eerder aanraden aan andere potentiële gebruikers. <br>
 Dit laag van plezier bereiken is veel moeilijker, maar daar moet bij het creatie van elk serieus en betrouwbaar product als doel worden gezet - een uitzonderlijke gebruikservaring waarbij de product voldoet aan de verwachtingen en behoeften. 
+<br>
+<h3>Conclusie</h3>
+Therese rondt haar artikel af met conclusie dat de oppervlakkige plezier zonder sterke basis slecht is voor de branding en zal onbetrouwbaar lijken. Ontwerpers van een product moeten zich vooral concentreren op streven naar perfect functioneel en bruikbaar interface, en algehele optimale ervaring, waarbij het product voldoet aan verwachting. 
 
-### Nawoord
-Teresa rondt haar artikel af met conclusie dat de oppervlakkige plezier zonder sterke basis slecht is voor de branding en zal onbetrouwbaar lijken. Ontwerpers van een product moeten zich vooral concentreren op streven naar perfect functioneel en bruikbaar interface, en algehele optimale ervaring, waarbij het product voldoet aan verwachting. 
+<h2>User Experience en Esthetiek</h2>
+Kate Moran begint haar artikel met de bewering, dat de gebruikers toleranter zijn ten aanzien van kleine functionaliteit problemen wanneer de interface visueel aantrekkelijk voor hen lijkt. Dit aesthetic-usability effect kan problemen met de gebruikersinterface tijdens user tests verbergen. <br><br>
+<b>Aesthetic-usability effect</b> - term uit de psychologie van de gebruiker: wat goed uitziet, kan ook goed werken. De neiging van de gebruikers om visueel aantrekkelijke product als goed bruikbaar te beschouwen.<br><br>
 
-##
+Kate beweert, dat een goed gebruikservaring nooit alleen functioneel kan zijn, maar dat een visueel aantrekkelijke design een cruciaal rol speelt in hoe de gebruikers jouw product ervaren. <br> Maar tegelijk, aesthetic-usability effect heeft beperkingen. Bij wat grotere functionaliteit problemen wordt een prettige visueel design nutteloos en is de slechte gebruikerservaring natuurlijk onvermijdbaar.  
+
+Kate raadt aan om voorbeelden van het esthetisch-bruikbaarheidseffect in jouw gebruikersonderzoek identificeren, door te observeren wat jouw gebruikers doen en te luisteren naar wat ze zeggen.
+
