@@ -76,7 +76,8 @@ Therese rondt haar artikel af met conclusie dat de oppervlakkige plezier zonder 
 Kate Moran begint haar artikel met de bewering, dat de gebruikers toleranter zijn ten aanzien van kleine functionaliteit problemen wanneer de interface visueel aantrekkelijk voor hen lijkt. Dit aesthetic-usability effect kan problemen met de gebruikersinterface tijdens user tests verbergen. <br><br>
 <b>Aesthetic-usability effect</b> - term uit de psychologie van de gebruiker: wat goed uitziet, kan ook goed werken. De neiging van de gebruikers om visueel aantrekkelijke product als goed bruikbaar te beschouwen.<br><br>
 
-Kate beweert, dat een goed gebruikservaring nooit alleen functioneel kan zijn, maar dat een visueel aantrekkelijke design een cruciaal rol speelt in hoe de gebruikers jouw product ervaren. <br> Maar tegelijk, aesthetic-usability effect heeft beperkingen. Bij wat grotere functionaliteit problemen wordt een prettige visueel design nutteloos en is de slechte gebruikerservaring natuurlijk onvermijdbaar.  
+Kate beweert, dat een goed gebruikservaring nooit alleen functioneel kan zijn, maar dat een visueel aantrekkelijke design een cruciaal rol speelt in hoe de gebruikers jouw product ervaren. <br> Maar tegelijk, aesthetic-usability effect heeft beperkingen. Bij wat grotere functionaliteit problemen wordt een prettige visueel design nutteloos en is de slechte gebruikerservaring natuurlijk onvermijdbaar <b>Als voorbeeld:</b><br><br>
+Website Arcadis, adviesbureau (wat belangrijk is om in de gaten te houden, aangezien functionaliteitseisen) gebruikt grote achtergrondfoto's op vele pagina's van de website. Aan het begin van de user test, was tester positief erover en vond dat een mooie, kleurrijke foto aan de begin van elk pagina plezier toevoegt aan de ervaring. 
 
 Kate raadt aan om voorbeelden van het esthetisch-bruikbaarheidseffect in jouw gebruikersonderzoek identificeren, door te observeren wat jouw gebruikers doen en te luisteren naar wat ze zeggen.
 
