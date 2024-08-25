@@ -50,7 +50,7 @@ Ik heb twee artikelen gelezen met soortgelijke thema: User Experience en Estheth
 Ik ga dieper in de inhoud van beide artikelen, en daarna ga ik ze vergelijken op verschillen, want het is vooral interessant omdat de veld van UI en UX veel is veranderd van 2017 ten opzichte van nu, en interessant of die verschillen ook te opmerken zijn bij het vergelijken van dezew artikelen. 
 
 
-## Artikel  
+## A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences  
 Esthetische verfraaiingen van UI kunnen slechts oppervlakkig plezier bieden aan de gebruiker. Echte voldoening ontstaat pas in interfaces die functioneel, betrouwbaar en gebruiksvriendelijk zijn.
 
 В этой статье мы постараемся дать определение понятию «удовольствие пользователя», провести различие между двумя типами удовольствия: поверхностным и глубоким, а также дать некоторое представление о том, стоит ли стремиться к удовольствию.
@@ -59,5 +59,9 @@ Het is moeilijk om user delight te definiëren omdat de prettige ervaring van de
 
 De vraag die ze stelt in dit artikel : 'Является ли создание восторга целью, достойной времени и внимания дизайнеров?'. 
 
- Therese komt hier op de Aarron Walter's Hierarchy of User Needs piramide, waar de functional en reliable op de bodem van de piramide staat, en de pleasurable op de top. 
-Het product moet in de eerste plaats functioneel en bruikbaar zijn, anders voegt de esthetische kant daarvan nooit iets toe aan de waardevolle ervaring van de gebruiker. Zonder functioneel en betrouwbaar aspect van de interface kunnen de behoeftes van de gebruiker van een website of een app nooit kwalitatief worden vervuld. 
+### Hiërarchie van gebruikersbehoeften
+Therese komt eerst terug op de Aarron Walter's Hierarchy of User Needs pyramide, waar de functional en reliable op de bodem van de piramide staat, en de pleasurable op de top. Het product moet in de eerste plaats functioneel en bruikbaar zijn, anders voegt de esthetische kant daarvan nooit iets toe aan de waardevolle ervaring van de gebruiker. Zonder functioneel en betrouwbaar aspect van de interface kunnen de behoeftes van de gebruiker van een website of een app nooit kwalitatief worden vervuld. Als de functionaliteit en betrouwbaarheid er zijn, moet interface ook makkelijk zijn in gebruik: die moet niet veel moeite vragen van de gebruiker om al zijn functies uitzoeken en begrijpen. Met alles voldaan, kan de gebruiker de mooie en prachtige kant van de interface waarderen. 
+
+Theorie van Walter duidt dus op, dat de product esthetisch en pleziervol kan zijn, als het goed bruikbaar is voor de user.
+
+
