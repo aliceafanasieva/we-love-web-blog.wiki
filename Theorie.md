@@ -44,9 +44,13 @@ Deze twee artikelen hebben een gemeenschappelijk gedachte over de belang van de 
 
 # Usability en User Delight
 
-### Introductie
-Ik heb twee artikelen gelezen met soortgelijke thema: User Experience en Esthethiek. In de eerste 
+## Introductie
+Ik heb twee artikelen gelezen met soortgelijke thema: User Experience en Esthethiek. In de eerste artikel van Therese Fessenden 'A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences' uit 2017 _________________  , en in de andere artikel van Kate Moran 'The Aesthetic-Usability Effect' uit 2024 verteld ze in tegenstelling ________________ . 
 
+Ik ga dieper in de inhoud van beide artikelen, en daarna ga ik ze vergelijken op verschillen, want het is vooral interessant omdat de veld van UI en UX veel is veranderd van 2017 ten opzichte van nu, en interessant of die verschillen ook te opmerken zijn bij het vergelijken van dezew artikelen. 
+
+
+## Artikel  
 Esthetische verfraaiingen van UI kunnen slechts oppervlakkig plezier bieden aan de gebruiker. Echte voldoening ontstaat pas in interfaces die functioneel, betrouwbaar en gebruiksvriendelijk zijn.
 
 
