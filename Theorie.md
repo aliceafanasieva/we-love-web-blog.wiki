@@ -69,5 +69,9 @@ Therese beweert, dat er twee lagen van plezier bestaan, die de gebruikers van ee
 Oppervlakkig plezier is lokaal, meestal afkomstig van bepaalde uitgesloten eigenschappen van de interface, zoals: leuke animaties, microinteracties etc. Ze kunnen groot indruk maken op de gebruiker van 'delightful' ervaring, in een stereotypische begrip van prettigheid van de interface. Maar oppervlakkig effect van plezier is nutteloos, wanneer de basis van de product (hiërarchie van gebruikersbehoeften) niet ideaal is. Gebruikers kunnen vaak een oppervlakkig plezier krijgen op een website, terwijl hun hele gebruikservaring slecht zal blijven.
 
 Diep plezier in tegenstelling is een gevoel van het geheel, en komt pas wanneer alle gebruikersbehoeften zijn gesloten. Dit gevoel van diepe genot valt weinig op voor de gewone gebruiker en is minder indrukwekkend, maar is veel meer waardevol. Gebruiker ervaart diep genot van zijn ervaring, wanneer er geen storing is in zogenaamd 'flow' - gebruiker kan zijn doelen bereiken zonder storing en afleiding. Gebruikers, die een diep plezier ervaren door een interface, zullen dit product eerder aanraden aan andere potentiële gebruikers. 
+Dit laag van plezier bereiken is veel moeilijker, maar daar moet bij het creatie van elk serieus en betrouwbaar product als doel worden gezet - een uitzonderlijke gebruikservaring waarbij de product voldoet aan de verwachtingen en behoeften. 
 
+### Nawoord
+Teresa rondt haar artikel af met conclusie dat de oppervlakkige plezier zonder sterke basis slecht is voor de branding en zal onbetrouwbaar lijken. Ontwerpers van een product moeten zich vooral concentreren op streven naar perfect functioneel en bruikbaar interface, en algehele optimale ervaring, waarbij het product voldoet aan verwachting. 
 
+##
