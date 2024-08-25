@@ -60,8 +60,18 @@ Het is moeilijk om user delight te definiëren omdat de prettige ervaring van de
 De vraag die ze stelt in dit artikel : 'Является ли создание восторга целью, достойной времени и внимания дизайнеров?'. 
 
 ### Hiërarchie van gebruikersbehoeften
-Therese komt eerst terug op de Aarron Walter's Hierarchy of User Needs pyramide, waar de functional en reliable op de bodem van de piramide staat, en de pleasurable op de top. Het product moet in de eerste plaats functioneel en bruikbaar zijn, anders voegt de esthetische kant daarvan nooit iets toe aan de waardevolle ervaring van de gebruiker. Zonder functioneel en betrouwbaar aspect van de interface kunnen de behoeftes van de gebruiker van een website of een app nooit kwalitatief worden vervuld. Als de functionaliteit en betrouwbaarheid er zijn, moet interface ook makkelijk zijn in gebruik: die moet niet veel moeite vragen van de gebruiker om al zijn functies uitzoeken en begrijpen. Met alles voldaan, kan de gebruiker de mooie en prachtige kant van de interface waarderen. 
+
+Therese komt eerst terug op de Aarron Walter's Hierarchy of User Needs pyramide, waar de functional en reliable op de bodem van de piramide staat, en de pleasurable op de top. 
+
+Het product moet in de eerste plaats functioneel en bruikbaar zijn, anders voegt de esthetische kant daarvan nooit iets toe aan de waardevolle ervaring van de gebruiker. Zonder functioneel en betrouwbaar aspect van de interface kunnen de behoeftes van de gebruiker van een website of een app nooit kwalitatief worden vervuld. Als de functionaliteit en betrouwbaarheid er zijn, moet interface ook makkelijk zijn in gebruik: die moet niet veel moeite vragen van de gebruiker om al zijn functies uitzoeken en begrijpen. Met alles voldaan, kan de gebruiker de mooie en prachtige kant van de interface waarderen. 
 
 Theorie van Walter duidt dus op, dat de product esthetisch en pleziervol kan zijn, als het goed bruikbaar is voor de user.
+
+### Oppervlakkig en diep plezier
+
+Therese beweert, dat er twee lagen van plezier bestaan, die de gebruikers van een interface kunnen ervaren: oppervlakkig en diep. 
+
+Oppervlakkig plezier is lokaal, meestal afkomstig van bepaalde uitgesloten eigenschappen van de interface, zoals: leuke animaties, microinteracties etc. Deze elementen van interface zijn alleen effectief wanneer de basis van de product (hiërarchie van gebruikersbehoeften) ideaal is. Ze kunnen groot indruk maken op de gebruiker van 'delightful' ervaring, in een stereotypische begrip van prettigheid van de interface. 
+
 
 
